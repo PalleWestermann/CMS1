@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CMS/CMS.csproj" />
+  <Project Path="DAL/DAL.csproj" />
+  <Project Path="Domain/Domain.csproj" />
+</Solution>
